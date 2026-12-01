@@ -16,7 +16,7 @@
     "minimum-stability": "stable",
     "require": {
         "php": "^7.4|^8.0",
-        "guzzlehttp/guzzle": "^7.4",
+        "guzzlehttp/guzzle": "^7.12.1",
         "ext-json": "*"
     },
     "require-dev": {
